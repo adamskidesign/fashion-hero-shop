@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { Geist } from "next/font/google";
+import { Inter } from "next/font/google";
 import { Shell } from "@/components/shell";
 import "./globals.css";
 
-const geist = Geist({
+const geist = Inter({
   variable: "--font-geist",
   subsets: ["latin"],
 });
