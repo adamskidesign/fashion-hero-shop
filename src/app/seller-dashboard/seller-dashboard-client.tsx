@@ -287,6 +287,7 @@ export function SellerDashboardClient() {
                   {!emailError && <div className="mb-5" />}
                   <button
                     type="submit"
+                    id="analytics-waitlist-submit"
                     className="w-full inline-flex items-center justify-center rounded-full px-6 py-3 text-[12px] uppercase tracking-[0.8px] font-semibold text-white hover:opacity-85 transition-opacity cursor-pointer"
                     style={{ backgroundColor: "#C9A84C" }}
                   >
